@@ -89,10 +89,10 @@
 
 [Live Service](https://vfr-flight-visualizer.vercel.app/) · [Repository](https://github.com/developer-sw/vfr-flight-visualizer) · [릴리스 검증](https://github.com/developer-sw/vfr-flight-visualizer/blob/main/docs/release-1.0.md)
 
-### 📚 Bookshop Spring Boot Migration
+### 📚 [Bookshop Spring Boot Migration](https://github.com/developer-sw/bookshop-springboot-migration)
 
 **교과 팀 실습 · 레거시 웹 애플리케이션 현대화**  
-`2026.11 ~ 2026.12` · `비공개 저장소`
+`2026.11 ~ 2026.12` · `공개 저장소`
 
 Spring MVC/JSP/MyBatis 기반 도서 쇼핑몰을 Spring Boot로 전환하는 팀 실습에서 주문 처리와 최종 통합을 담당했습니다. 주문·장바구니 트랜잭션, 롤백, 중복 주문 및 소유권 검증을 개선하고 실제 Oracle 환경에서 통합 검증을 수행했습니다.
 

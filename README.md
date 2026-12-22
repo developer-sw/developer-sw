@@ -38,13 +38,14 @@
 
 ### 🧪 [InvariantLab](https://github.com/developer-sw/invariantlab)
 
-**AI가 제안한 테스트 규칙의 오류를 찾는 Java 검증 도구**  
+**AI로 예약 조건을 해석하고 테스트 규칙의 오류를 찾는 Java 검증 도구**  
 `개인 프로젝트` · `Backend / Test Engineering` · `2026.11`
 
-- **규칙 검증** · 사용자가 승인한 예약 정책과 AI가 제안한 테스트 규칙을 **256개 합성 상태**에서 비교했습니다.
-- **오류 재현** · 동시 예약 요청 20건의 결과를 재생해 성공 응답은 한 건이지만 응답을 받은 사람과 실제 예약자가 다른 오류를 검출했습니다.
+- **개발·배포** · [Google Firebase #BuildHybridAI 2026](https://devpost.com/software/invariantlab)에 개인으로 출품했습니다. 웹 앱은 Firebase Hosting에, Spring Boot API와 PostgreSQL은 Render에 배포했습니다.
+- **규칙 검증** · 예약이 정확히 한 건 저장됐는지만 확인하던 테스트에 성공 응답 수, 잔여 수량, 예약 시간대와 예약자 검사를 추가했습니다. 합성 상태 256개 중 잘못 통과한 사례가 **63개에서 0개로** 줄었습니다.
+- **오류 재현** · 동시 예약 요청 20건의 기록을 재생하면서 성공 응답의 사용자 ID만 바꿨습니다. 예약과 성공 응답이 각각 한 건이어도 **예약자 불일치**를 검출했습니다.
 
-[한국어 소개](https://github.com/developer-sw/invariantlab/blob/main/README.ko.md) · [Java 검증 엔진](https://github.com/developer-sw/invariantlab/blob/main/backend/src/main/java/lab/invariant/engine/OracleEngine.java) · [실행 결과](https://github.com/developer-sw/invariantlab/blob/main/benchmarks/production-booking-20261130.json)
+[Live Demo (로그인 불필요)](https://invariantlab-hybrid-spike.web.app/judge.html) · [워크벤치 (운영자용)](https://invariantlab-hybrid-spike.web.app/) · [시연 영상 (2분 17초)](https://www.youtube.com/watch?v=e_ZS0d_gxn8) · [실행 가이드](https://github.com/developer-sw/invariantlab/blob/main/README.ko.md) · [Java 검증 엔진](https://github.com/developer-sw/invariantlab/blob/main/backend/src/main/java/lab/invariant/engine/OracleEngine.java) · [실행 결과](https://github.com/developer-sw/invariantlab/blob/main/benchmarks/production-booking-20261130.json)
 
 ### 👔 [입을래? | Ippulrae](https://github.com/developer-sw/ippulrae-backend)
 
